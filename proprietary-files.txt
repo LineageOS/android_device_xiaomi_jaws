@@ -109,5 +109,3 @@ vendor/firmware/mt7663_usb/EEPROM_MT7663.bin:vendor/lib/firmware/EEPROM_MT7663.b
 vendor/firmware/mt7663_usb/TxPwrLimit_MT76x3.dat:vendor/lib/firmware/TxPwrLimit_MT76x3.dat
 vendor/firmware/mt7663_usb/WIFI_RAM_CODE_MT7663.bin:vendor/lib/firmware/WIFI_RAM_CODE_MT7663.bin
 vendor/firmware/mt7663_usb/wifi.cfg:vendor/lib/firmware/wifi_mt7663.cfg
-vendor/firmware/regulatory.db:vendor/lib/firmware/regulatory.db
-vendor/firmware/regulatory.db.p7s:vendor/lib/firmware/regulatory.db.p7s
