@@ -3,10 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-## Bluetooth
-PRODUCT_PACKAGES += \
-    BluetoothOverlayTarget
-
 ## IR remote control
 PRODUCT_PACKAGES += \
     TvSettingsOverlayTarget \
