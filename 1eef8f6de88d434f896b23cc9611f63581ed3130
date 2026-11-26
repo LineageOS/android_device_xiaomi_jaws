@@ -16,6 +16,24 @@
       "message": "The new build identifier almost looks like a version downgrade.",
       "revId": "1eef8f6de88d434f896b23cc9611f63581ed3130",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "920b272b_849faaa8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38503
+      },
+      "writtenOn": "2026-11-26T20:51:46Z",
+      "side": 1,
+      "message": "Yes it\u0027s so confusing, they dropped the date codes.",
+      "parentUuid": "f01eff00_47007644",
+      "revId": "1eef8f6de88d434f896b23cc9611f63581ed3130",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
