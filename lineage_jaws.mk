@@ -24,7 +24,7 @@ PRODUCT_MODEL := MiTV-AFKR0
 PRODUCT_NAME := lineage_jaws
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    BuildDesc="jaws-user 14 UKG3.250107.001 V816.0.26.4.17.UZFAABX release-keys" \
-    BuildFingerprint=Xiaomi/jaws/jaws:14/UKG3.250107.001/V816.0.26.4.17.UZFAABX:user/release-keys \
+    BuildDesc="jaws-user 14 UKG3.250107.001 V816.0.1.0.UZFAABX release-keys" \
+    BuildFingerprint=Xiaomi/jaws/jaws:14/UKG3.250107.001/V816.0.1.0.UZFAABX:user/release-keys \
     DeviceProduct=jaws \
     SystemName=jaws

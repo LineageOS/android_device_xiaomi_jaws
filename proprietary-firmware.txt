@@ -1,4 +1,4 @@
 ## All firmware from this list, unless pinned and noted as otherwise,
-## are from jaws (V816.0.26.4.17.UZFAABX).
+## are from jaws (V816.0.1.0.UZFAABX).
 
 bootloader.img;AB
