@@ -6,4 +6,6 @@
 <resources>
     <!-- Uri to be overlaid by partner to show remote control infrared settings. -->
     <string name="bluetooth_ir_entry_slice_uri" translatable="false">content://org.lineageos.remotebuttons.slice/ir</string>
+    <!-- Uri to be overlaid by partner to show official remote control settings. -->
+    <string name="bluetooth_official_remote_entry_slice_uri" translatable="false">content://org.lineageos.remotebuttons.remote/remote</string>
 </resources>
