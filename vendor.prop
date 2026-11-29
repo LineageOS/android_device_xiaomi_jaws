@@ -1,5 +1,6 @@
 ## Bluetooth
 bluetooth.device.default_name=MiTV-AFKR0
+bluetooth.profile.bas.client.enabled=true
 bluetooth.profile.hfp.ag.enabled=false
 bluetooth.profile.opp.enabled=false
 bluetooth.profile.pbap.server.enabled=false
