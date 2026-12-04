@@ -25,6 +25,10 @@ PRODUCT_PACKAGES += \
     NetflixConfig \
     NetflixConfigOverlayTarget
 
+## Overlays
+PRODUCT_PACKAGES += \
+    LineageSDKOverlayTarget
+
 ## Platform
 TARGET_AMLOGIC_SOC := sc2
 
