@@ -34,6 +34,11 @@ vendor/lib/libsecmem.so
 ## Firmware - from onn/jarvis/SNA:14/URO4.260304.011.B1/15051976:user/release-keys
 vendor/lib/firmware/video/video_ucode.bin|bef106affdf7dbc459e2938eacf1b786cae03b44
 
+## HDCP
+odm/etc/firmware/firmware.le
+vendor/bin/hdcp_tx22
+vendor/etc/init/hdcp_tx22.rc
+
 ## Netflix
 product/etc/permissions/nrdp.xml
 product/etc/sysconfig/netflix.xml
