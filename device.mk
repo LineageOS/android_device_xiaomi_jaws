@@ -5,6 +5,7 @@
 
 ## IR remote control
 PRODUCT_PACKAGES += \
+    LineageSDKOverlayTarget \
     TvSettingsOverlayTarget \
     XiaomiRemoteButtons
 

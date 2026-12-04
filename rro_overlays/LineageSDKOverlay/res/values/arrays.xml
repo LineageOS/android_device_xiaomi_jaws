@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- The default keys, followed by the app keys of the Russian and Indian remotes, see
+         configs/keylayout/Vendor_2717_Product_32b9.kl. Order & size must match. -->
+    <integer-array name="keyhandler_keycodes">
+        <item>170</item> <!-- KEYCODE_TV -->
+        <item>176</item> <!-- KEYCODE_SETTINGS -->
+        <item>190</item> <!-- KEYCODE_BUTTON_3 -->
+        <item>191</item> <!-- KEYCODE_BUTTON_4 -->
+        <item>192</item> <!-- KEYCODE_BUTTON_5 -->
+        <item>193</item> <!-- KEYCODE_BUTTON_6 -->
+        <item>194</item> <!-- KEYCODE_BUTTON_7 -->
+        <item>195</item> <!-- KEYCODE_BUTTON_8 -->
+        <item>225</item> <!-- KEYCODE_PAIRING -->
+        <item>284</item> <!-- KEYCODE_ALL_APPS -->
+        <item>188</item> <!-- KEYCODE_BUTTON_1 -->
+        <item>197</item> <!-- KEYCODE_BUTTON_10 -->
+        <item>198</item> <!-- KEYCODE_BUTTON_11 -->
+        <item>199</item> <!-- KEYCODE_BUTTON_12 -->
+        <item>200</item> <!-- KEYCODE_BUTTON_13 -->
+        <item>201</item> <!-- KEYCODE_BUTTON_14 -->
+        <item>202</item> <!-- KEYCODE_BUTTON_15 -->
+        <item>203</item> <!-- KEYCODE_BUTTON_16 -->
+    </integer-array>
+
+    <string-array name="keyhandler_names" translatable="false">
+        <item>@*lineageos.platform:string/keyhandler_name_tv</item>
+        <item>@*lineageos.platform:string/keyhandler_name_settings</item>
+        <item>YouTube</item>
+        <item>Netflix</item>
+        <item>Prime Video</item>
+        <item>Disney+</item>
+        <item>HBO Max</item>
+        <item>Google Play</item>
+        <item>@*lineageos.platform:string/keyhandler_name_input</item>
+        <item>@*lineageos.platform:string/keyhandler_name_apps</item>
+        <item>VK Video</item>
+        <item>Wink</item>
+        <item>KION</item>
+        <item>ivi</item>
+        <item>Okko</item>
+        <item>Kinopoisk</item>
+        <item>Hotstar</item>
+        <item>Rutube</item>
+    </string-array>
+
+    <string-array name="keyhandler_packages">
+        <item>com.google.android.tv</item>
+        <item>android.settings.SETTINGS</item> <!-- This is an intent -->
+        <item>com.google.android.youtube.tv</item>
+        <item>com.netflix.ninja</item>
+        <item>com.amazon.amazonvideo.livingroom/com.amazon.ignition.IgnitionActivity</item>
+        <item>com.disney.disneyplus</item>
+        <item>com.hbo.hbonow</item>
+        <item>com.android.vending</item>
+        <item>com.google.android.intent.action.CONNECT_INPUT</item>
+        <item>android.intent.action.ALL_APPS</item>
+        <item>com.vk.tv</item>
+        <item>ru.rt.video.app.tv</item>
+        <item>ru.mts.mtstv</item>
+        <item>ru.ivi.client</item>
+        <item>ru.more.play</item>
+        <item>ru.kinopoisk.tv</item>
+        <item>in.startv.hotstar</item>
+        <item>ru.rutube.app</item>
+    </string-array>
+</resources>
