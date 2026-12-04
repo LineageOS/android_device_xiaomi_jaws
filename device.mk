@@ -8,6 +8,10 @@ PRODUCT_PACKAGES += \
     TvSettingsOverlayTarget \
     XiaomiRemoteButtons
 
+## Remote shortcut keys
+PRODUCT_PACKAGES += \
+    LineageSDKOverlayTarget
+
 ## Init
 PRODUCT_PACKAGES += \
     init.jaws.bluetooth.rc \
