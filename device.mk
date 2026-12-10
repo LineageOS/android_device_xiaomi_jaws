@@ -3,11 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-## IR remote control
-PRODUCT_PACKAGES += \
-    TvSettingsOverlayTarget \
-    XiaomiRemoteButtons
-
 ## Init
 PRODUCT_PACKAGES += \
     init.jaws.bluetooth.rc \
@@ -30,6 +25,7 @@ TARGET_AMLOGIC_SOC := sc2
 
 # Remote control
 PRODUCT_PACKAGES += \
+    XiaomiRemoteButtons \
     XiaomiRemoteVoice \
     ble-remote-scanner
 
@@ -37,7 +33,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/mediatek/wlan/wifi_hal \
-    hardware/xiaomi
+    hardware/xiaomi \
+    hardware/xiaomi/packages/RemoteButtons
 
 ## Wi-Fi
 PRODUCT_PACKAGES += \
