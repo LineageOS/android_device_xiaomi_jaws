@@ -37,7 +37,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
     hardware/mediatek/wlan/wifi_hal \
-    hardware/xiaomi
+    hardware/xiaomi \
+    hardware/xiaomi/packages/RemoteButtons
 
 ## Wi-Fi
 PRODUCT_PACKAGES += \
