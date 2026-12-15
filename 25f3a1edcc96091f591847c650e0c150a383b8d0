@@ -16,6 +16,23 @@
       "message": "@adel.ailane@proton.me can you review the entire topic?",
       "revId": "25f3a1edcc96091f591847c650e0c150a383b8d0",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "9ae5a78a_71f06f8b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-15T22:58:17Z",
+      "side": 1,
+      "message": "Pending translations update.",
+      "revId": "25f3a1edcc96091f591847c650e0c150a383b8d0",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
