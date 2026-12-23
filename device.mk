@@ -25,6 +25,7 @@ TARGET_AMLOGIC_SOC := sc2
 
 # Remote control
 PRODUCT_PACKAGES += \
+    RemoteButtonsOverlayTarget \
     XiaomiRemoteButtons \
     XiaomiRemoteVoice \
     ble-remote-scanner
