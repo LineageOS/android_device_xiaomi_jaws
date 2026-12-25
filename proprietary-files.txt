@@ -44,11 +44,6 @@ product/etc/permissions/nrdp.xml
 product/etc/sysconfig/netflix.xml
 vendor/etc/permissions/droidlogic.software.netflix.xml
 
-## OEM Lock
-vendor/bin/hw/android.hardware.oemlock@1.0-service.droidlogic
-vendor/etc/init/android.hardware.oemlock@1.0-service.droidlogic.rc
-vendor/etc/vintf/manifest/android.hardware.oemlock@1.0-service.droidlogic.xml
-
 ## Playready DRM
 vendor/bin/hw/android.hardware.drm@1.4-service.playready
 vendor/etc/init/android.hardware.drm@1.4-service.playready.rc
