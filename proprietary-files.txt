@@ -10,13 +10,8 @@ vendor/etc/mesondisplay.cfg
 vendor/etc/mesondisplay.cfg:recovery/root/system/etc/mesondisplay.cfg
 
 ## Bluetooth
-vendor/bin/hw/android.hardware.bluetooth@1.1-service-xiaomi;OVERRIDES=android.hardware.bluetooth@1.1-service-droidlogic
-vendor/bin/bt_platform_server
-vendor/etc/init/hw/init.xiaomi.bt_pf_server.rc
-vendor/etc/init/android.hardware.bluetooth@1.1-service-xiaomi.rc
-vendor/lib/android.hardware.bluetooth@1.0-impl-xiaomiex.so
 vendor/lib/libbluetooth_mtk_mi.so
-vendor/lib/libbt-vendor-mtk.so
+vendor/lib/libbt-vendor-mtk.so:vendor/lib/libbt-vendor.so;FIX_SONAME
 
 ## Bluetooth firmware
 vendor/firmware/mt7663_usb/mt7663_patch_e1_hdr.bin:vendor/lib/firmware/mt7663_patch_e1_hdr.bin
