@@ -10,10 +10,6 @@ PRODUCT_PACKAGES += \
     init.jaws.usb.rc \
     init.recovery.jaws.rc
 
-## Input
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/idc/Vendor_0001_Product_0001.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/Vendor_0001_Product_0001.idc
-
 ## Keylayout
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/configs/keylayout/Vendor_0001_Product_0001.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/Vendor_0001_Product_0001.kl \
