@@ -31,8 +31,6 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 ## SELinux
 include hardware/xiaomi/sepolicy/SEPolicy.mk
 
-BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
-
 ## Wi-Fi
 BOARD_HOSTAPD_DRIVER := NL80211
 BOARD_WPA_SUPPLICANT_DRIVER := NL80211
