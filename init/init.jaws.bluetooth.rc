@@ -3,7 +3,5 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-import /vendor/etc/init/hw/init.xiaomi.bt_pf_server.rc
-
 on boot
     insmod /vendor/lib/modules/btmtk_usb.ko
